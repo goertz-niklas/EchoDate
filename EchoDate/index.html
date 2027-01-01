@@ -17,56 +17,90 @@
     <main>
         <div class="navbar">
             <ul>
-                <li class="active"><a href="#" onclick="SwitchContent(0);">HOMES</a></li>
-                <li><a href="#" onclick="SwitchContent(1);">MUSIC</a></li>
-                <li><a href="#" onclick="SwitchContent(2);">ABOUT</a></li>
+                <li class="active"><a href="#" onclick="SwitchContent(0);">HOME</a></li>
+                <li><a href="#music" onclick="SwitchContent(1);">MUSIC</a></li>
+                <li><a href="#about" onclick="SwitchContent(2);">ABOUT</a></li>
                 <li><a href="mailto:info@echodate.de">CONTACT</a></li>
-                <li><a href="#" onclick="SwitchContent(3);">GALLERY</a></li>
-                <!--<li><a href="#">SHOP</a></li>-->
+                <li><a href="#gallery" onclick="SwitchContent(3);">GALLERY</a></li>
             </ul>
         </div>
 
         <div class="card-wrap">
             <div class="shadow"></div>
-
             <div class="border-box">
-
-                <!-- CONTENT -->
                 <div id="home">
-                    <div class="header-image">
-                        <img src="img/band-image.png" alt="">
-                    </div>
-
                     <div class="logo-image">
                         <img src="img/logo.svg" alt="">
+                    </div>
+
+                    <div id="dummkoepfe" class="header-image">
+                        <img src="img/band-image.png" alt="">
                     </div>
                 </div>
 
                 <div id="music">
-                    <div class="widgets">
-                        <iframe class="test" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6BZWKF6GUgf91G5gVhMRaZ?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                         
-                        <!--
+                    <div class="widgets player" id="musicwid1" data-src="mp3/NLT.wav">
                         <div class="fake-player test">
                             <div class="wrap-img">
                                 <img class="fake-player-cover" src="https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fa5a47400958e77a269c79ca">
-                                    <div class="wrap">
-                                        <p class="title">Not Like That</p>
-                                        <p class="artist">ECHO DATE</p>
+                                
+                                <div class="wrap">
+                                    <p class="title">Not Like That</p>
+                                    <p class="artist">ECHO DATE</p>
+                                    <div class="test-timeline">
+                                        <div class="progress" style="width: 0%;"></div>
                                     </div>
+                                </div>
                             </div>
 
-                            <div class="play-btn">
+                            <div class="play-btn toggle-play">
                                 <svg viewBox="0 0 24 24" fill="#fff">
                                     <path d="M1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12m8.75-4.567a.5.5 0 0 0-.75.433v8.268a.5.5 0 0 0 .75.433l7.161-4.134a.5.5 0 0 0 0-.866z"></path>
                                 </svg>
                             </div>
                         </div>
+                    </div>
 
-                        <iframe class="test" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6BZWKF6GUgf91G5gVhMRaZ?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                        <iframe class="test" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6BZWKF6GUgf91G5gVhMRaZ?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                        <iframe class="test" data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/6BZWKF6GUgf91G5gVhMRaZ?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                        -->
+                    <div class="widgets player" id="musicwid2" data-src="mp3/NISYD.wav">
+                        <div class="fake-player test">
+                            <div class="wrap-img">
+                                <img class="fake-player-cover" src="https://images.unsplash.com/photo-1530128118208-89f6ce02b37b?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+                                <div class="wrap">
+                                    <p class="title">Now I See You Dancing</p>
+                                    <p class="artist">ECHO DATE</p>
+                                    <div class="test-timeline">
+                                        <div class="progress" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="play-btn toggle-play">
+                                <svg viewBox="0 0 24 24" fill="#fff">
+                                    <path d="M6 4h4v16H6zm8 0h4v16h-4z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="widgets player" id="musicwid3" data-src="mp3/Running.mp3">
+                        <div class="fake-player test">
+                            <div class="wrap-img">
+                                <img class="fake-player-cover" src="https://images.unsplash.com/photo-1608447714925-599deeb5a682?q=80&w=2072&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+                                <div class="wrap">
+                                    <p class="title">Running (Demo)</p>
+                                    <p class="artist">ECHO DATE</p>
+                                    <div class="test-timeline">
+                                        <div class="progress" style="width: 0%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="play-btn toggle-play">
+                                <svg viewBox="0 0 24 24" fill="#fff">
+                                    <path d="M1 12C1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11S1 18.075 1 12m8.75-4.567a.5.5 0 0 0-.75.433v8.268a.5.5 0 0 0 .75.433l7.161-4.134a.5.5 0 0 0 0-.866z"></path>
+                                </svg>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -81,146 +115,196 @@
                     </div>
                 </div>
 
-                <div id="gallery">
-                    <div class="dark">
-                        <div class="slideshow-container">
-                            <a class="prev" onclick="plusSlides(-1)">❮</a>
+<div id="gallery">
+    <div class="dark">
+        <div class="slideshow-container">
 
-                            <div class="mySlides fade">
-                                <img src="img/card-2.png" class="slider-image">
-                            </div>
-
-                            <div class="mySlides fade">
-                                <img src="img/luibass.jpeg" class="slider-image">
-                            </div>
- 
-                            <a class="next" onclick="plusSlides(1)">❯</a>
-                        </div>
-                    </div>
-                </div>
-                <!-- CONTENT -->
-                 
+            <div class="mySlides">
+                <img src="img/cir3.jpeg" class="slider-image">
             </div>
-        </div>     
-        
-    </main>
-    
-    <footer>
-    <div class="footer-navbar">
-        <div class="rose" onclick="SwitchTheme();"></div>
-        © 2026 ECHO DATE - ALL RIGHTS RESERVED
 
-        <ul>
-            <li><a href="https://www.deezer.com/en/artist/393598081" target="_blank">
-                <img src="img/deezer.svg" height="20"></img>
-            </a></li>
-            <li><a href="https://www.instagram.com/echodateband" target="_blank">
-                <img src="img/instagram.svg" height="20"></img>
-            </a></li>
-            <li><a href="https://www.youtube.com/@echodate" target="_blank">
-                <img src="img/youtube.svg" height="20"></img>
-            </a></li>
-            <li><a href="https://music.youtube.com/watch?v=g1f_tmbODPU&si=sJ3jmkO_ClYILGSy" target="_blank">
-                <img src="img/youtubemusic.svg" height="20"></img>
-            </a></li>
-            <li><a href="https://open.spotify.com/intl-de/artist/0aNBjGGFSuX0UqrCalMkMz" target="_blank">
-                <img src="img/spotify.svg" height="20"></img>
-            </a></li>
-            <li><a href="https://music.apple.com/us/artist/echo-date/6774259650" target="_blank">
-                <img src="img/applemusic.svg" height="20"></img>
-            </a></li>
-        </ul>    
+            <div class="mySlides">
+                <img src="img/cir1.jpeg" class="slider-image">
+            </div>
+
+            <div class="mySlides">
+                <img src="img/card-2.png" class="slider-image">
+            </div>
+
+            <div class="mySlides">
+                <img src="img/luibass.jpeg" class="slider-image">
+            </div>
+
+            <div class="mySlides">
+                <img src="img/cir2.jpeg" class="slider-image">
+            </div>
+
+            <button class="prev" onclick="plusSlides(-1)">❮</button>
+            <button class="next" onclick="plusSlides(1)">❯</button>
+
+        </div>
     </div>
-    </footer>
-        
-    <script>
+</div>
 
-        function SwitchContent(contentIndex){
-            switch(contentIndex){
-                case 0:
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[0].classList.add("active");
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[1].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[2].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[4].classList = "";
-                    document.getElementById("home").style.display = "block";
-                    document.getElementById("music").style.display = "none";
-                    document.getElementById("about").style.display = "none";
-                    document.getElementById("gallery").style.display = "none";
-                    break;
-                case 1:
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[0].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[1].classList.add("active");
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[2].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[4].classList = "";
-                    document.getElementById("home").style.display = "none";
-                    document.getElementById("music").style.display = "block";
-                    document.getElementById("about").style.display = "none";
-                    document.getElementById("gallery").style.display = "none";
-                    break;
-                case 2:
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[0].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[1].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[2].classList.add("active");
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[4].classList = "";
-                    document.getElementById("home").style.display = "none";
-                    document.getElementById("music").style.display = "none";
-                    document.getElementById("about").style.display = "block";
-                    document.getElementById("gallery").style.display = "none";
-                    break;
-                case 3:
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[0].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[1].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[2].classList = "";
-                    document.getElementsByClassName("navbar")[0].childNodes[1].children[4].classList.add("active");
-                    document.getElementById("home").style.display = "none";
-                    document.getElementById("music").style.display = "none";
-                    document.getElementById("about").style.display = "none";
-                    document.getElementById("gallery").style.display = "block";
-                    break;
-            }
-        }
+<!-- Fullscreen Viewer -->
+<div id="fullscreen-viewer">
+    <button class="close-viewer" onclick="closeFullscreen()">×</button>
+    <button class="fullscreen-prev" onclick="plusSlides(-1)">❮</button>
 
-        const themes = ["theme1", "theme2", "theme3"];
-        let currentTheme = 0;
+    <img id="fullscreen-image" src="" alt="Band gallery">
 
-        function SwitchTheme(){
-            currentTheme++;
+    <button class="fullscreen-next" onclick="plusSlides(1)">❯</button>
+</div>
 
-            if(currentTheme > themes.length-1){
-                currentTheme = 0;
-            }
-            document.documentElement.classList = "";
-            document.documentElement.classList.add(themes[currentTheme]);
-        }
+                 
+                <footer>
+                    <div class="footer-navbar">
+                    <div class="rose"></div>
+                    © 2026 ECHO DATE - ALL RIGHTS RESERVED
 
-    </script>
-
+                    <ul>
+                    <li><a href="https://www.deezer.com/en/artist/393598081" target="_blank">
+                    <img src="img/deezer.svg" height="20"></img>
+                    </a></li>
+                    <li><a href="https://www.instagram.com/echodateband" target="_blank">
+                    <img src="img/instagram.svg" height="20"></img>
+                    </a></li>
+                    <li><a href="https://www.youtube.com/@echodate" target="_blank">
+                    <img src="img/youtube.svg" height="20"></img>
+                    </a></li>
+                    <li><a href="https://music.youtube.com/watch?v=g1f_tmbODPU&si=sJ3jmkO_ClYILGSy" target="_blank">
+                    <img src="img/youtubemusic.svg" height="20"></img>
+                    </a></li>
+                    <li><a href="https://open.spotify.com/intl-de/artist/0aNBjGGFSuX0UqrCalMkMz" target="_blank">
+                    <img src="img/spotify.svg" height="20"></img>
+                    </a></li>
+                    <li><a href="https://music.apple.com/us/artist/echo-date/6774259650" target="_blank">
+                    <img src="img/applemusic.svg" height="20"></img>
+                    </a></li>
+                    </ul>    
+                    </div>
+                </footer>
+            </div>
+        </div>  
+    </main>
 
     <script>
-        let slideIndex = 1;
-            showSlides(slideIndex);
+        // Deine Slideshow-Funktionen
+        // ...
 
-        function plusSlides(n) {
-            showSlides(slideIndex += n);
+        // Scroll Fade Animation
+        function initScrollFade() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("scroll-visible");
+                    } else {
+                        entry.target.classList.remove("scroll-visible");
+                    }
+                });
+            }, {
+                threshold: 0.7
+            });
+
+            document.querySelectorAll(
+                "#dummkoepfe, #musicwid1, #musicwid2, #musicwid3, #about, #gallery, .fake-player"
+            ).forEach(element => observer.observe(element));
         }
 
-        function currentSlide(n) {
-            showSlides(slideIndex = n);
-        }
-
-        function showSlides(n) {
-            let i;
-            let slides = document.getElementsByClassName("mySlides");
-            if (n > slides.length) {slideIndex = 1}    
-            if (n < 1) {slideIndex = slides.length}
-            for (i = 0; i < slides.length; i++) {
-                slides[i].style.display = "none";  
-            }
-            slides[slideIndex-1].style.display = "block";  
-        }
+        initScrollFade();
     </script>
 
+    <script>
+let slideIndex = 0;
+let autoSwitch;
+const slides = document.querySelectorAll(".mySlides");
 
+const fullscreenViewer = document.getElementById("fullscreen-viewer");
+const fullscreenImage = document.getElementById("fullscreen-image");
+
+function showSlides() {
+
+    slides.forEach(slide => {
+        slide.classList.remove("active");
+    });
+
+    slides[slideIndex].classList.add("active");
+
+    // Fullscreen-Bild aktualisieren
+    fullscreenImage.src = slides[slideIndex]
+        .querySelector("img").src;
+}
+
+function plusSlides(n) {
+    slideIndex += n;
+
+    if (slideIndex >= slides.length) {
+        slideIndex = 0;
+    }
+
+    if (slideIndex < 0) {
+        slideIndex = slides.length - 1;
+    }
+
+    showSlides();
+    resetAutoSwitch();
+}
+
+function startAutoSwitch() {
+    autoSwitch = setInterval(() => {
+        slideIndex = (slideIndex + 1) % slides.length;
+        showSlides();
+    }, 5500);
+}
+
+function resetAutoSwitch() {
+    clearInterval(autoSwitch);
+
+    if (!fullscreenViewer.classList.contains("open")) {
+        startAutoSwitch();
+    }
+}
+
+// Bilder anklickbar machen
+slides.forEach((slide, index) => {
+    slide.addEventListener("click", () => {
+
+        slideIndex = index;
+        showSlides();
+
+        fullscreenViewer.classList.add("open");
+        document.body.style.overflow = "hidden";
+
+        clearInterval(autoSwitch);
+    });
+});
+
+// Fullscreen schließen
+function closeFullscreen() {
+    fullscreenViewer.classList.remove("open");
+    document.body.style.overflow = "";
+
+    startAutoSwitch();
+}
+
+// ESC zum Schließen
+document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+        closeFullscreen();
+    }
+
+    if (fullscreenViewer.classList.contains("open")) {
+        if (e.key === "ArrowRight") plusSlides(1);
+        if (e.key === "ArrowLeft") plusSlides(-1);
+    }
+});
+
+// Start
+showSlides();
+startAutoSwitch();
+    </script>
+
+    <script src="audiojs.js"></script>
 
   </body>
 </html>
