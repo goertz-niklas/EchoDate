@@ -16,6 +16,10 @@ audioPlayers.forEach((player) => {
     const audio = new Audio(src);
 
     const playBtn = player.querySelector(".toggle-play");
+
+    const playBtn1 = player.querySelector(".playbtn");
+    const pauseBtn1 = player.querySelector(".pausebtn");
+
     const timeline = player.querySelector(".test-timeline");
     const progressBar = player.querySelector(".progress");
     const currentTimeElem = player.querySelector(".time .current");
@@ -37,19 +41,19 @@ audioPlayers.forEach((player) => {
                 const otherAudio = p.audioRef;
                 if (otherAudio && !otherAudio.paused) {
                     otherAudio.pause();
-                    p.querySelector(".toggle-play").classList.remove("pause");
-                    p.querySelector(".toggle-play").classList.add("play");
+                    p.querySelector(".playbtn").classList.remove("hide");
+                    p.querySelector(".pausebtn").classList.add("hide");
                 }
             }
         });
 
         if (audio.paused) {
-            playBtn.classList.remove("play");
-            playBtn.classList.add("pause");
+            playBtn1.classList.add("hide");
+            pauseBtn1.classList.remove("hide");
             audio.play();
         } else {
-            playBtn.classList.remove("pause");
-            playBtn.classList.add("play");
+            playBtn1.classList.remove("hide");
+            pauseBtn1.classList.add("hide");
             audio.pause();
         }
     });
